@@ -27,6 +27,10 @@ http://stream.spreeradio.de/spree-80er/mp3-128/konsole
 #EXTINF:-1 tvg-logo="https://www.spreeradio.de/favicon.ico" group-title="Radio",105.5 SpreeRadio Love
 http://stream.spreeradio.de/spree-love/mp3-128/konsole
 
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://www.spreeradio.de/favicon.ico" group-title="Weihnachten",[span_1](start_span)105'5 Spreeradio Weihnachtsradio[span_1](end_span)
+https://stream.spreeradio.de/spree-event/mp3-128/konsole/
+
 #EXTINF:-1 tvg-logo="https://www.spreeradio.de/favicon.ico" group-title="Radio",105.5 SpreeRadio Rock
 http://stream.spreeradio.de/spree-rock/mp3-128/konsole
 
@@ -63,13 +67,13 @@ http://nrj.de/disneyhits.mp3
 #EXTINF:-1 tvg-logo="https://www.liferadio.at/favicon.ico" group-title="Radio",Life Radio Oberösterreich
 https://stream.liferadio.at/liferadio/mp3-192.mp3
 
-#EXTINF:-1 tvg-logo="https://www.ffh.de/fileadmin/templates/ffh/images/logo.png" group-title="Radio",FFH Charts Hits
+#EXTINF:-1 tvg-logo="https://www.radiotaddy.de/..." group-title="Radio",Radio Teddy - Charts Hits
 http://streamtdy.ir-media-tec.com/charts-hits/mp3-128/web/play.mp3
 
-#EXTINF:-1 tvg-logo="https://www.ffh.de/fileadmin/templates/ffh/images/logo.png" group-title="Radio",FFH Xmas Hits
+#EXTINF:-1 tvg-logo="https://www.radiotaddy.de/..." group-title="Radio",Radio Teddy - Xmas Hits
 https://streamtdy.ir-media-tec.com/xmas-hits/mp3-128/web/play.mp3
 
-#EXTINF:-1 tvg-logo="https://www.ffh.de/fileadmin/templates/ffh/images/logo.png" group-title="Radio",FFH Eure Superstars
+#EXTINF:-1 tvg-logo="https://www.radiotaddy.de/..." group-title="Radio",Radio Teddy - Eure Superstars
 http://streamtdy.ir-media-tec.com/eure-superstars/mp3-128/web/play.mp3
 
 #EXTINF:-1 tvg-logo="https://www.104.6rtl.com/favicon.ico" group-title="Radio",104.6 RTL Berlin
