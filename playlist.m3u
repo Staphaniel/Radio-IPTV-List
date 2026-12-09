@@ -1,89 +1,88 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://www.harmonyfm.de/fileadmin/templates/harmonyfm/images/logo.png" group-title="Radio",harmony.fm Live
-https://mp3.harmonyfm.de/harmonyfm/hqlivestream.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",harmony.fm Live
+https://harmonyfm.de
 
-#EXTINF:-1 tvg-logo="https://www.harmonyfm.de/fileadmin/templates/harmonyfm/images/logo.png" group-title="Radio",harmony.fm 80er
-http://mp3.harmonyfm.de/hrmchannels/hq80
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",harmony.fm 80er
+https://harmonyfm.de
 
-#EXTINF:-1 tvg-logo="https://www.harmonyfm.de/fileadmin/templates/harmonyfm/images/logo.png" group-title="Radio",harmony.fm 80er 90er Kultnacht
-http://mp3.harmonyfm.de/hrmchannels/hq80er90erkultnight.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",harmony.fm 80er 90er Kultnacht
+https://harmonyfm.de
 
-#EXTINF:-1 tvg-logo="https://www.harmonyfm.de/fileadmin/templates/harmonyfm/images/logo.png" group-title="Radio",harmony.fm Schlager
-http://mp3.harmonyfm.de/hrmchannels/hqstars02.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",harmony.fm Schlager
+https://harmonyfm.de
 
-#EXTINF:-1 tvg-logo="https://www.harmonyfm.de/fileadmin/templates/harmonyfm/images/logo.png" group-title="Radio",harmony.fm Xmas
-http://mp3.harmonyfm.de/hrmplus/hqxmas.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",harmony.fm Xmas
+https://harmonyfm.de
 
-#EXTINF:-1 tvg-logo="https://www.spreeradio.de/favicon.ico" group-title="Radio",105.5 SpreeRadio Live
-https://stream.spreeradio.de/spree.live/mp3-128/konsole
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",105.5 SpreeRadio Live
+https://spreeradio.de
 
-#EXTINF:-1 tvg-logo="https://www.spreeradio.de/favicon.ico" group-title="Radio",105.5 SpreeRadio Event
-http://stream.spreeradio.de/spree-event/mp3-128/konsole
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",105.5 SpreeRadio Event
+https://spreeradio.de
 
-#EXTINF:-1 tvg-logo="https://www.spreeradio.de/favicon.ico" group-title="Radio",105.5 SpreeRadio 80er
-http://stream.spreeradio.de/spree-80er/mp3-128/konsole
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",105.5 SpreeRadio 80er
+https://spreeradio.de
 
-#EXTINF:-1 tvg-logo="https://www.spreeradio.de/favicon.ico" group-title="Radio",105.5 SpreeRadio Love
-http://stream.spreeradio.de/spree-love/mp3-128/konsole
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",105.5 SpreeRadio Love
+https://spreeradio.de
 
-#EXTM3U
-#EXTINF:-1 tvg-logo="https://www.spreeradio.de/favicon.ico" group-title="Weihnachten",[span_1](start_span)105'5 Spreeradio Weihnachtsradio[span_1](end_span)
-https://stream.spreeradio.de/spree-event/mp3-128/konsole/
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Weihnachten",105.5 SpreeRadio Weihnachtsradio
+https://spreeradio.de
 
-#EXTINF:-1 tvg-logo="https://www.spreeradio.de/favicon.ico" group-title="Radio",105.5 SpreeRadio Rock
-http://stream.spreeradio.de/spree-rock/mp3-128/konsole
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",105.5 SpreeRadio Rock
+https://spreeradio.de
 
-#EXTINF:-1 tvg-logo="https://absolutradio.de/assets/img/logos/absolut-christmastime.png" group-title="Radio",Absolut Bella / Christmastime
-https://edge15.live-sm.absolutradio.de/absolut-christmastime/stream/mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Absolut Bella / Christmastime
+https://absolutradio.de
 
-#EXTINF:-1 tvg-logo="https://absolutradio.de/assets/img/logos/absolut-lovesongs.png" group-title="Radio",Absolut Lovesongs
-https://absolut-lovesongs.live-sm.absolutradio.de/absolut-lovesongs/stream/mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Absolut Lovesongs
+https://absolutradio.de
 
-#EXTINF:-1 tvg-logo="https://absolutradio.de/assets/img/logos/absolut-relax.png" group-title="Radio",Absolut Relax
-https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Absolut Relax
+https://absolutradio.de
 
-#EXTINF:-1 tvg-logo="https://absolutradio.de/assets/img/logos/absolut-top.png" group-title="Radio",Absolut Top
-https://absolut-top.live-sm.absolutradio.de/absolut-top/stream/mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Absolut Top
+https://absolutradio.de
 
-#EXTINF:-1 tvg-logo="https://www.bigfm.de/favicon.ico" group-title="Radio",bigFM Deutschland
-https://stream.bigfm.de/deutschland/mp3-128/private
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",bigFM Deutschland
+https://bigfm.de
 
-#EXTINF:-1 tvg-logo="https://www.dashitradio.de/favicon.ico" group-title="Radio",DAS HITRADIO
-https://stream.dashitradio.de/dashitradio/mp3-128/stream.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",DAS HITRADIO
+https://dashitradio.de
 
-#EXTINF:-1 tvg-logo="https://deluxemusic.tv/favicon.ico" group-title="Radio",Deluxe Music
-https://audiostreams.deluxemusic.tv/deluxemusic/mp3-192
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Deluxe Music
+https://deluxemusic.tv
 
-#EXTINF:-1 tvg-logo="https://deluxemusic.tv/favicon.ico" group-title="Radio",Deluxe Lounge
-https://audiostreams.deluxemusic.tv/lounge/mp3-192
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Deluxe Lounge
+https://deluxemusic.tv
 
-#EXTINF:-1 tvg-logo="https://www.energy.de/favicon.ico" group-title="Radio",ENERGY Digital
-http://nrj.de/digital   
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",ENERGY Digital
+https://nrj.de
 
-#EXTINF:-1 tvg-logo="https://www.energy.de/favicon.ico" group-title="Radio",ENERGY Disney Hits
-http://nrj.de/disneyhits.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",ENERGY Disney Hits
+https://nrj.de
 
-#EXTINF:-1 tvg-logo="https://www.liferadio.at/favicon.ico" group-title="Radio",Life Radio Oberösterreich
-https://stream.liferadio.at/liferadio/mp3-192.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Life Radio Oberösterreich
+https://liferadio.at
 
-#EXTINF:-1 tvg-logo="https://www.radiotaddy.de/..." group-title="Radio",Radio Teddy - Charts Hits
-http://streamtdy.ir-media-tec.com/charts-hits/mp3-128/web/play.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Radio Teddy - Charts Hits
+https://ir-media-tec.com
 
-#EXTINF:-1 tvg-logo="https://www.radiotaddy.de/..." group-title="Radio",Radio Teddy - Xmas Hits
-https://streamtdy.ir-media-tec.com/xmas-hits/mp3-128/web/play.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Radio Teddy - Xmas Hits
+https://ir-media-tec.com
 
-#EXTINF:-1 tvg-logo="https://www.radiotaddy.de/..." group-title="Radio",Radio Teddy - Eure Superstars
-http://streamtdy.ir-media-tec.com/eure-superstars/mp3-128/web/play.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Radio Teddy - Eure Superstars
+https://ir-media-tec.com
 
-#EXTINF:-1 tvg-logo="https://www.104.6rtl.com/favicon.ico" group-title="Radio",104.6 RTL Berlin
-http://rtlberlin.streamabc.net/rtlb-1046rtllive-mp3-192-4947175
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",104.6 RTL Berlin
+https://streamabc.net
 
-#EXTINF:-1 tvg-logo="https://www.hr3.de/favicon.ico" group-title="Radio",hr3 Live
-https://dispatcher.rndfnk.com/hr/hr3/live/mp3/128/stream.mp3
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",hr3 Live
+https://rndfnk.com
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Hitradio_%C3%963.svg/200px-Hitradio_%C3%963.svg.png" group-title="Österreich",Ö3
-http://orf-live.ors-shoutcast.at/oe3-q2a
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Österreich",Ö3
+https://ors-shoutcast.at
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Kronehit_Logo2018_Nachtblau_rgb.svg/200px-Kronehit_Logo2018_Nachtblau_rgb.svg.png" group-title="Österreich",kronehit
-https://secureonair.krone.at/kronehit-ultra-hd.
+#EXTINF:-1 radio="true" tvg-logo="" group-title="Österreich",kronehit
+https://krone.at
