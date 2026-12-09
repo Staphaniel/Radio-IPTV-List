@@ -1,88 +1,88 @@
 #EXTM3U
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",harmony.fm Live
+#EXTINF:-1 radio="true" group-title="Radio",harmony.fm Live
 https://harmonyfm.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",harmony.fm 80er
-https://harmonyfm.de
+#EXTINF:-1 radio="true" group-title="Radio",harmony.fm 80er
+http://harmonyfm.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",harmony.fm 80er 90er Kultnacht
-https://harmonyfm.de
+#EXTINF:-1 radio="true" group-title="Radio",harmony.fm 80er 90er Kultnacht
+http://harmonyfm.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",harmony.fm Schlager
-https://harmonyfm.de
+#EXTINF:-1 radio="true" group-title="Radio",harmony.fm Schlager
+http://harmonyfm.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",harmony.fm Xmas
-https://harmonyfm.de
+#EXTINF:-1 radio="true" group-title="Radio",harmony.fm Xmas
+http://harmonyfm.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",105.5 SpreeRadio Live
+#EXTINF:-1 radio="true" group-title="Radio",105.5 SpreeRadio Live
 https://spreeradio.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",105.5 SpreeRadio Event
+#EXTINF:-1 radio="true" group-title="Radio",105.5 SpreeRadio Event
+http://spreeradio.de
+
+#EXTINF:-1 radio="true" group-title="Radio",105.5 SpreeRadio 80er
+http://spreeradio.de
+
+#EXTINF:-1 radio="true" group-title="Radio",105.5 SpreeRadio Love
+http://spreeradio.de
+
+#EXTINF:-1 radio="true" group-title="Weihnachten",105.5 SpreeRadio Weihnachtsradio
 https://spreeradio.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",105.5 SpreeRadio 80er
-https://spreeradio.de
+#EXTINF:-1 radio="true" group-title="Radio",105.5 SpreeRadio Rock
+http://spreeradio.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",105.5 SpreeRadio Love
-https://spreeradio.de
-
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Weihnachten",105.5 SpreeRadio Weihnachtsradio
-https://spreeradio.de
-
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",105.5 SpreeRadio Rock
-https://spreeradio.de
-
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Absolut Bella / Christmastime
+#EXTINF:-1 radio="true" group-title="Radio",Absolut Bella - Christmastime
 https://absolutradio.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Absolut Lovesongs
+#EXTINF:-1 radio="true" group-title="Radio",Absolut Lovesongs
 https://absolutradio.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Absolut Relax
+#EXTINF:-1 radio="true" group-title="Radio",Absolut Relax
 https://absolutradio.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Absolut Top
+#EXTINF:-1 radio="true" group-title="Radio",Absolut Top
 https://absolutradio.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",bigFM Deutschland
+#EXTINF:-1 radio="true" group-title="Radio",bigFM Deutschland
 https://bigfm.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",DAS HITRADIO
+#EXTINF:-1 radio="true" group-title="Radio",DAS HITRADIO
 https://dashitradio.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Deluxe Music
+#EXTINF:-1 radio="true" group-title="Radio",Deluxe Music
 https://deluxemusic.tv
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Deluxe Lounge
+#EXTINF:-1 radio="true" group-title="Radio",Deluxe Lounge
 https://deluxemusic.tv
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",ENERGY Digital
-https://nrj.de
+#EXTINF:-1 radio="true" group-title="Radio",ENERGY Digital
+http://nrj.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",ENERGY Disney Hits
-https://nrj.de
+#EXTINF:-1 radio="true" group-title="Radio",ENERGY Disney Hits
+http://nrj.de
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Life Radio Oberösterreich
+#EXTINF:-1 radio="true" group-title="Radio",Life Radio Oberösterreich
 https://liferadio.at
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Radio Teddy - Charts Hits
+#EXTINF:-1 radio="true" group-title="Radio",Radio Teddy - Charts Hits
+http://ir-media-tec.com
+
+#EXTINF:-1 radio="true" group-title="Radio",Radio Teddy - Xmas Hits
 https://ir-media-tec.com
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Radio Teddy - Xmas Hits
-https://ir-media-tec.com
+#EXTINF:-1 radio="true" group-title="Radio",Radio Teddy - Eure Superstars
+http://ir-media-tec.com
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",Radio Teddy - Eure Superstars
-https://ir-media-tec.com
+#EXTINF:-1 radio="true" group-title="Radio",104.6 RTL Berlin
+http://streamabc.net
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",104.6 RTL Berlin
-https://streamabc.net
-
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Radio",hr3 Live
+#EXTINF:-1 radio="true" group-title="Radio",hr3 Live
 https://rndfnk.com
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Österreich",Ö3
-https://ors-shoutcast.at
+#EXTINF:-1 radio="true" group-title="Österreich",Ö3
+http://ors-shoutcast.at
 
-#EXTINF:-1 radio="true" tvg-logo="" group-title="Österreich",kronehit
+#EXTINF:-1 radio="true" group-title="Österreich",kronehit
 https://krone.at
