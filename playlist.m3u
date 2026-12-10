@@ -1,85 +1,85 @@
 #EXTM3U
 
 #EXTINF:-1 radio="true" group-title="Radio",harmony.fm Live
-https://harmonyfm.de
+https://mp3.harmonyfm.de/harmonyfm/hqlivestream.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",harmony.fm 80er
-http://harmonyfm.de
+http://mp3.harmonyfm.de/hrmchannels/hq80
 
 #EXTINF:-1 radio="true" group-title="Radio",harmony.fm 80er 90er Kultnacht
-http://harmonyfm.de
+http://mp3.harmonyfm.de/hrmchannels/hq80er90erkultnight.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",harmony.fm Xmas
-http://harmonyfm.de
+http://mp3.harmonyfm.de/hrmplus/hqxmas.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",105.5 SpreeRadio Live
-https://spreeradio.de
+https://stream.spreeradio.de/spree.live/mp3-128/konsole
 
 #EXTINF:-1 radio="true" group-title="Radio",105.5 SpreeRadio Event
-http://spreeradio.de
+http://stream.spreeradio.de/spree-event/mp3-128/konsole
 
 #EXTINF:-1 radio="true" group-title="Radio",105.5 SpreeRadio 80er
-http://spreeradio.de
+http://stream.spreeradio.de/spree-80er/mp3-128/konsole
 
 #EXTINF:-1 radio="true" group-title="Radio",105.5 SpreeRadio Love
-http://spreeradio.de
+http://stream.spreeradio.de/spree-love/mp3-128/konsole
 
 #EXTINF:-1 radio="true" group-title="Weihnachten",105.5 SpreeRadio Weihnachtsradio
-https://spreeradio.de
+https://stream.spreeradio.de/spree-event/mp3-128/konsole/
 
 #EXTINF:-1 radio="true" group-title="Radio",105.5 SpreeRadio Rock
-http://spreeradio.de
+http://stream.spreeradio.de/spree-rock/mp3-128/konsole
 
 #EXTINF:-1 radio="true" group-title="Radio",Absolut Bella - Christmastime
-https://absolutradio.de
+https://edge15.live-sm.absolutradio.de/absolut-christmastime/stream/mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",Absolut Lovesongs
-https://absolutradio.de
+https://absolut-lovesongs.live-sm.absolutradio.de/absolut-lovesongs/stream/mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",Absolut Relax
-https://absolutradio.de
+https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",Absolut Top
-https://absolutradio.de
+https://absolut-top.live-sm.absolutradio.de/absolut-top/stream/mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",bigFM Deutschland
-https://bigfm.de
+https://stream.bigfm.de/deutschland/mp3-128/private
 
 #EXTINF:-1 radio="true" group-title="Radio",DAS HITRADIO
-https://dashitradio.de
+https://stream.dashitradio.de/dashitradio/mp3-128/stream.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",Deluxe Music
-https://deluxemusic.tv
+https://audiostreams.deluxemusic.tv/deluxemusic/mp3-192
 
 #EXTINF:-1 radio="true" group-title="Radio",Deluxe Lounge
-https://deluxemusic.tv
+https://audiostreams.deluxemusic.tv/lounge/mp3-192
 
 #EXTINF:-1 radio="true" group-title="Radio",ENERGY Digital
 http://nrj.de
 
 #EXTINF:-1 radio="true" group-title="Radio",ENERGY Disney Hits
-http://nrj.de
+http://nrj.de/digital
 
 #EXTINF:-1 radio="true" group-title="Radio",Life Radio Oberösterreich
-https://liferadio.at
+https://stream.liferadio.at/liferadio/mp3-192.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",Radio Teddy - Charts Hits
-http://ir-media-tec.com
+http://charts-hits/mp3-128/web/play.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",Radio Teddy - Xmas Hits
-https://ir-media-tec.com
+https://xmas-hits/mp3-128/web/play.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",Radio Teddy - Eure Superstars
-http://ir-media-tec.com
+http://eure-superstars/mp3-128/web/play.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",104.6 RTL Berlin
-http://streamabc.net
+http://rtlberlin.streamabc.net/rtlb-1046rtllive-mp3-192-4947175
 
 #EXTINF:-1 radio="true" group-title="Radio",hr3 Live
 https://rndfnk.com
 
 #EXTINF:-1 radio="true" group-title="Österreich",Ö3
-http://ors-shoutcast.at
+http://orf-live.ors-shoutcast.at/oe3-q2a
 
 #EXTINF:-1 radio="true" group-title="Österreich",kronehit
-https://krone.at
+https:// secureonair.krone.at/kronehit-ultra-hd.mp3
