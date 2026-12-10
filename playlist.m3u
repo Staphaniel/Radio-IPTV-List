@@ -4,7 +4,7 @@
 https://mp3.harmonyfm.de/harmonyfm/hqlivestream.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",harmony.fm 80er
-http://mp3.harmonyfm.de/hrmchannels/hq80
+http://hrmplus/hq80er.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",harmony.fm 80er 90er Kultnacht
 http://mp3.harmonyfm.de/hrmchannels/hq80er90erkultnight.mp3
@@ -55,31 +55,31 @@ https://audiostreams.deluxemusic.tv/deluxemusic/mp3-192
 https://audiostreams.deluxemusic.tv/lounge/mp3-192
 
 #EXTINF:-1 radio="true" group-title="Radio",ENERGY Digital
-http://nrj.de
+http://nrj.de/digital
 
 #EXTINF:-1 radio="true" group-title="Radio",ENERGY Disney Hits
-http://nrj.de/digital
+http://nrj.de/disneyhits
 
 #EXTINF:-1 radio="true" group-title="Radio",Life Radio Oberösterreich
 https://stream.liferadio.at/liferadio/mp3-192.mp3
 
-#EXTINF:-1 radio="true" group-title="Radio",Radio Teddy - Charts Hits
-http://charts-hits/mp3-128/web/play.mp3
+#EXTINF:-1 radio="true" group-title="Radio",Radio TEDDY - Hits für Kids
+https://streamtdy.ir-media-tec.com/hits-fuer-kids/mp3-128/web/play.mp3
 
-#EXTINF:-1 radio="true" group-title="Radio",Radio Teddy - Xmas Hits
-https://xmas-hits/mp3-128/web/play.mp3
+#EXTINF:-1 radio="true" group-title="Radio",Radio TEDDY - Weihnachtshits 
+http://streamtdy.ir-media-tec.com/xmas-hits/mp3-128/web/play.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",Radio Teddy - Eure Superstars
-http://eure-superstars/mp3-128/web/play.mp3
+https://streamtdy.ir-media-tec.com/cool-eure-superstars/mp3-128/web/play.mp3
 
 #EXTINF:-1 radio="true" group-title="Radio",104.6 RTL Berlin
 http://rtlberlin.streamabc.net/rtlb-1046rtllive-mp3-192-4947175
 
 #EXTINF:-1 radio="true" group-title="Radio",hr3 Live
-https://rndfnk.com
+https://dispatcher.rndfnk.com/hr/hr3/live/mp3/high
 
 #EXTINF:-1 radio="true" group-title="Österreich",Ö3
 http://orf-live.ors-shoutcast.at/oe3-q2a
 
 #EXTINF:-1 radio="true" group-title="Österreich",kronehit
-https:// secureonair.krone.at/kronehit-ultra-hd.mp3
+https://secureonair.krone.at/kronehit-hp.mp3
