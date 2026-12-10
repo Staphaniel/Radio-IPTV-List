@@ -3,8 +3,8 @@
 #EXTINF:-1 radio="true" group-title="Radio",harmony.fm Live
 https://mp3.harmonyfm.de/harmonyfm/hqlivestream.mp3
 
-#EXTINF:-1 radio="true" group-title="Radio",harmony.fm 80er
-http://hrmplus/hq80er.mp3
+#EXTINF:-1 radio="true" group-title="Radio",80er Superstars
+http://streams.harmonyfm.de/hrmchannels/mp3/hqstars02.m3u
 
 #EXTINF:-1 radio="true" group-title="Radio",harmony.fm 80er 90er Kultnacht
 http://mp3.harmonyfm.de/hrmchannels/hq80er90erkultnight.mp3
